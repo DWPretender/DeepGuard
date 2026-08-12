@@ -1,0 +1,107 @@
+# ============================================================
+# DeepGuard monorepo .gitignore
+# Existing .gitignore files inside subprojects can be retained.
+# This root file adds repository-wide protection.
+# ============================================================
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# Secrets / machine-local configuration
+.env
+.env.*
+!.env.example
+**/application-local.yml
+**/application-local.yaml
+**/application-dev-local.yml
+**/application-dev-local.yaml
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Java / Maven / Spring Boot
+**/target/
+**/.classpath
+**/.project
+**/.settings/
+**/.factorypath
+**/logs/
+**/*.log
+
+# DeepGuard temporary audio storage
+**/data/uploads/
+**/data/uploads/**
+
+# Node / Vue / Vite
+**/node_modules/
+**/dist/
+**/.vite/
+**/.cache/
+**/coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.coverage
+**/htmlcov/
+**/.tox/
+**/.nox/
+**/.venv/
+**/venv/
+**/env/
+**/*.egg-info/
+**/.eggs/
+**/.ipynb_checkpoints/
+
+# Local ASR / pretrained-weight directories used by DeepGuard
+/deepguard-inference/faster-whisper-base/
+/deepguard-inference/weights/
+/deepguard-inference/checkpoints/
+/deepguard-inference/pretrained_weights/
+
+# Model weights / large ML artifacts
+**/*.pth
+**/*.pt
+**/*.ckpt
+**/*.safetensors
+**/*.onnx
+**/*.engine
+**/model.bin
+
+# Generated experiment artifacts
+**/outputs/
+**/runs/
+**/wandb/
+
+# Temporary files
+**/tmp/
+**/temp/
+*.tmp
+*.bak
+
+# Frontend local environment files
+**/.env.local
+**/.env.*.local
+
+# Keep source-code directories, docs/images, configuration files,
+# and small public assets tracked unless explicitly excluded above.

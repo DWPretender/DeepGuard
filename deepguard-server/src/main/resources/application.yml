@@ -1,0 +1,43 @@
+server:
+  port: 8080
+
+#  servlet:
+#    encoding:
+#     charset: UTF-8
+#     enabled: true
+#     force: true
+
+spring:
+  application:
+    name: deepguard-server
+
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 55MB
+
+  ai:
+    model:
+      chat: ollama
+
+    chat:
+      client:
+        tool-calling:
+          enabled: true
+
+    ollama:
+      base-url: http://127.0.0.1:11434
+
+      chat:
+        model: qwen3:4b-instruct
+        temperature: 0.3
+        num-ctx: 4096
+        num-predict: 512
+
+deepguard:
+  inference:
+    base-url: http://127.0.0.1:8000
+
+  storage:
+    audio-directory: ./data/uploads
+    audio-ttl-minutes: 30

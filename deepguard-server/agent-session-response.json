@@ -1,0 +1,1 @@
+{"answer":"模型预测为真实音频，检测结果倾向于真实。音频被判定为真实语音，伪造概率低于3.6%。","detection":{"model_id":"xlsr-mamba","label":"real","real_probability":0.9641459584236145,"fake_probability":0.0358540341258049,"raw_score":-3.2917866706848145,"device":"cuda:0","inference_time_ms":42.27878598612733,"filename":"B_1329_15_D.wav","execution_mode":"real"},"provider":"ollama","model":"qwen3:4b-instruct"}
